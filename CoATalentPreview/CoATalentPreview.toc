@@ -1,0 +1,6 @@
+## Interface: 30300
+## Version: 1.0.0
+## Title: CoA Talent Preview
+## Author: Xennma
+## Notes: Allows you to Preview Talents in Ascension CoA by clicking on the Specialization Banner Art.
+CoATalentPreview.lua
